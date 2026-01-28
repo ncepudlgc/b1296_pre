@@ -70,4 +70,4 @@ This is a simple project to access market data from TwelveData.com. Now, I'd lik
 
 ## PR链接
 
-待创建
+https://github.com/ncepudlgc/b1296_pre/pull/1
