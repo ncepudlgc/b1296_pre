@@ -1,0 +1,7 @@
+.git
+.gitignore
+.dockerignore
+*.swp
+*.swo
+*~
+.DS_Store
